@@ -10,6 +10,6 @@ html, body {
 }
 body {
     background-color: #d78c8c; /*BackgroundColour*/
-    collor: #360404; /*Textcolour*/ 
+    color: #360404; /*Textcolour*/ 
     padding: 20px;
 }
